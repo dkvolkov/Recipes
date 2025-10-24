@@ -4,6 +4,6 @@
 
 - avocado
 - lemon
-- salt
+
 
 ## Instructions
